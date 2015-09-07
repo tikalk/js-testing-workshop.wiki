@@ -1,7 +1,7 @@
 ## Environment Requirements  
 1. node.js platform - http://nodejs.org
 1. make sure *npm* exists ```npm -v```
-1. Git on terminal / command line (can use github desktop for windows - see tips)
+1. Git on terminal / command line (can use github desktop for windows - [see tips](#instructions-for-windows-for-karma-if-doesnt-work)  
 1. Make sure 'git' is available and exists in window's path ```git``` in cmd  
 1. install Bower & Gulp with nodejs: ```npm i -g gulp bower```
 1. Code Editor (Any)
